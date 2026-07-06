@@ -1,0 +1,22 @@
+# Binaries
+/deepfake-detection-go
+/bin/
+*.exe
+*.out
+*.test
+
+# Compiled native SDK libraries (proprietary, provided by FaceOnLive)
+*.so
+*.dylib
+*.dll
+
+# Local environment / secrets
+.env
+
+# Go build & module caches
+/vendor/
+
+# Editor / OS noise
+.idea/
+.vscode/
+.DS_Store
