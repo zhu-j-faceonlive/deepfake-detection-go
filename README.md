@@ -1,5 +1,7 @@
 # Deepfake Detection Microservice (Go)
 
+[![CI](https://github.com/zhu-j-faceonlive/deepfake-detection-go/actions/workflows/ci.yml/badge.svg)](https://github.com/zhu-j-faceonlive/deepfake-detection-go/actions/workflows/ci.yml)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Go 1.22](https://img.shields.io/badge/Go-1.22-00ADD8.svg)](https://go.dev/)
 
